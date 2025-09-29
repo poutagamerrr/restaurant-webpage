@@ -1,0 +1,151 @@
+<html>
+<!-- header section-->
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Restaurant Webpage</title>
+    <link rel="stylesheet" href="styles.css">
+    <!--bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <!--font awesome-->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <!--custom css -->
+    <link rel="stylesheet" href="shop.css">
+</head>
+
+<body>
+    <!--navbar-->
+    <nav class="navbar navbar-expand-lg navbar-light bg-danger">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="#">YumYard</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="#">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">About Us</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button"
+                            data-bs-toggle="dropdown" aria-expanded="false">
+                            Our Menu
+                        </a>
+                        <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+                            <li><a class="dropdown-item" href="#">Appetizers</a></li>
+                            <li><a class="dropdown-item" href="#">Main Courses</a></li>
+                            <li><a class="dropdown-item" href="#">Desserts</a></li>
+                            <li><a class="dropdown-item" href="#">Beverages</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link disabled" href="#" tabindex="-1" aria-disabled="true">Contact</a>
+                    </li>
+                </ul>
+                <form class="d-flex me-2 mb-2 mb-lg-0">
+                    <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search">
+                    <button class="btn btn-outline-dark" type="submit">Search</button>
+                </form>
+                <div class="d-flex">
+                    <button type="button" class="btn btn-dark"><i class="fa-regular fa-cart-shopping"></i>card</button>
+                </div>
+            </div>
+        </div>
+    </nav>
+    <!--hero section-->
+
+    <div class="hero">
+        <section id="home">
+            <h1>Welcome to YumYard</h1>
+            <p>Your favorite place for delicious food!</p>
+            <a href="#menu" class="btn btn-primary">Explore Our Menu</a>
+            <h2 class="text-center ">Experience the best dining with us!</h2>
+        </section>
+    </div>
+    <!-- product section-->
+    <div class="container my-5">
+        <section id="home">
+            <div>
+                <section id="menu">
+                    <h2 class="text-center">Menu</h2>
+                    <p class="text-center">Explore our delicious offerings:</p>
+            </div>
+    </div>
+    <!--product grid-->
+    <div class="row align-items-start">
+        <!-- product 1-->
+        <div class="col-lg-4 col-md-6 mb-4">
+            <div class="card">
+                <img src="appetizers.jpg" class="card-img-top" alt="...">
+                <div class="card-body">
+                    <h5 class="card-title">Appetizers</h5>
+                    <p class="card-text">Fresh Atlantic salmon grilled to perfection with lemon butter.</p>
+                    <a href="#" class="btn btn-primary">Add To Card</a>
+                </div>
+            </div>
+        </div>
+        <!-- product 2-->
+        <div class="col-lg-4 col-md-6 mb-4">
+            <div class="card">
+                <img src="Main courses.jpg" class="card-img-top" alt="...">
+                <div class="card-body">
+                    <h5 class="card-title">Main courses</h5>
+                    <p class="card-text">Juicy sirloin steak served with seasonal vegetables.</p>
+                    <a href="#" class="btn btn-primary">Add To Card</a>
+                </div>
+            </div>
+        </div>
+        <!--product 3-->
+        <div class="col-lg-4 col-md-6 mb-4">
+            <div class="card">
+                <img src="dessert.jpg" class="card-img-top" alt="...">
+                <div class="card-body">
+                    <h5 class="card-title">Desserts</h5>
+                    <p class="card-text">Classic Italian pasta tossed with fresh garden vegetables.</p>
+                    <a href="#" class="btn btn-primary">Go somewhere</a>
+                </div>
+            </div>
+        </div>
+        <!--product 4-->
+        <div class="col-lg-4 col-md-6 mb-4">
+            <div class="card">
+                <img src="Beverages.jpg" class="card-img-top" alt="...">
+                <div class="card-body">
+                    <h5 class="card-title">Beverages</h5>
+                    <p class="card-text">Spicy grilled chicken served with mint yogurt dip.</p>
+                    <a href="#" class="btn btn-primary">Go somewhere</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <section id="about">
+        <h2>About Us</h2>
+        <p>We are committed to providing the best culinary experience.</p>
+    </section>
+
+    <section id="contact">
+        <h2>Contact</h2>
+        <p>Email:YumYard1@gmail.com
+        <footer>
+            <p>copyright &copy;2025 </p>
+        </footer>
+
+        <!-- bootstrap JS-->
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+            integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
+            crossorigin="anonymous"></script>>
+        </sec>
+
+</body>
+
+</html>
